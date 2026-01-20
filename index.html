@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>NPB代表選出システム | ポートフォリオ</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>NPB代表選出システム</h1>
+  <p class="subtitle">
+    NPB公式データを用いた日本代表選手選出Webアプリ
+  </p>
+</header>
+
+<section>
+  <h2>アプリ概要</h2>
+  <p>
+    NPB公式サイトの成績データをもとに、  
+    独自スコアロジックを用いて日本代表選手を自動選出するWebアプリです。
+  </p>
+  <p>
+    データ収集・整形・分析・可視化までを一貫して実装しています。
+  </p>
+</section>
+
+<section>
+  <h2>開発背景</h2>
+  <p>
+    スポーツデータ分析に興味があり、
+    「感覚ではなくデータで評価する仕組み」を形にしたいと考え開発しました。
+  </p>
+  <p>
+    単なるスクレイピングではなく、
+    年度差・表記ゆれ・欠損データを考慮した設計を意識しています。
+  </p>
+</section>
+
+<section>
+  <h2>主な機能</h2>
+  <ul>
+    <li>年度別の日本代表選手自動選出</li>
+    <li>打者・投手ごとの独自スコア計算</li>
+    <li>球団別成績の閲覧</li>
+    <li>SQLiteによる高速データ参照</li>
+  </ul>
+</section>
+
+<section>
+  <h2>画面イメージ</h2>
+
+  <div class="image-block">
+    <h3>トップ画面</h3>
+    <img src="images/top.png" alt="トップ画面">
+  </div>
+
+  <div class="image-block">
+    <h3>日本代表選出画面</h3>
+    <img src="images/representative.png" alt="代表選出画面">
+  </div>
+
+  <div class="image-block">
+    <h3>球団別成績画面</h3>
+    <img src="images/team_stats.png" alt="球団別成績">
+  </div>
+</section>
+
+<section>
+  <h2>使用技術</h2>
+  <ul>
+    <li>Python / Flask</li>
+    <li>pandas / SQLite</li>
+    <li>HTML / CSS</li>
+    <li>GitHub</li>
+  </ul>
+</section>
+
+<section>
+  <h2>工夫した点・アピールポイント</h2>
+  <ul>
+    <li>年度・球団ごとのデータ差異に対応した正規化処理</li>
+    <li>PA（打席数）を考慮したスコア補正ロジック</li>
+    <li>DB化による高速なデータ読み込み</li>
+    <li>未経験でも理解しやすいUI構成</li>
+  </ul>
+</section>
+
+<section>
+  <h2>GitHub</h2>
+  <p>
+    ソースコードはこちら：
+    <br>
+    <a href="https://github.com/Gaku0207/npb-representative-portfolio" target="_blank">
+      GitHubリポジトリを見る
+    </a>
+  </p>
+</section>
+
+<footer>
+  <p>© 2026 Gaku Hisanaga</p>
+</footer>
+
+</body>
+</html>
